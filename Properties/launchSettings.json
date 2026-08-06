@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Eje_usa_IF_else_Switch": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
